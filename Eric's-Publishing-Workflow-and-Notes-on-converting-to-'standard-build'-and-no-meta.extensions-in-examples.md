@@ -21,14 +21,14 @@ echo "-k remove the meta.profile elements from all the examples = $NO_PROFILE # 
 echo "================================================================="
 ~~~
 
-To remove the meta extensions for title and description from the example json files and clean up the repro before doing a PR to the upstream branch:
-1. run the bash script with the parameters '-sy' (sushi only and converts all yaml files to json)
-2. run the bash script with the parameter '-in' (strips the meta-extensions from the examples and runs the ig publisher only)
-3. Optionally remove the `resources-yaml`, `examples-yaml`, and `fsh-generated` folders from the github repository and update .gitignore to ignore them from being uploaded from the local build.
-4. Now it can be built using the ig-scripts provided with the publisher and the meta-extensions in the examples won't be published.
-5. Commit to github and send a PR to the upstream branch
+To remove the meta extensions for the title and description from the example JSON files and clean up the repro before doing a PR to the upstream branch:
+1. Run the bash script with the parameters '-sy' (sushi only and convert all YAML files to JSON)
+2. Run the bash script with the parameter '-in' (strips the meta-extensions from the examples and runs the ig publisher only).
+3. Optionally remove the `resources-yaml`, `examples-yaml`, and `fsh-generated` folders from the GitHub repository and update .gitignore to ignore them from being uploaded from the local build.
+4. Now, it can be built using the ig-scripts the publisher provided, and the examples' meta-extensions won't be published.
+5. Commit to GitHub and send a PR to the upstream branch
 
 
-Note: I updated the .github/workflows to run a Github action to build and deploy the ig on github pages. It requires Lloyd's scripts and the `fsh-generated` folder in the repository. How to remove a submodule is unclear to me.
+Note: I updated the .github/workflows to run a Github action to build and deploy the ig on GitHub pages. It requires Lloyd's scripts and the `fsh-generated` folder in the repository. How I remove the submodule is unclear.
 
 
