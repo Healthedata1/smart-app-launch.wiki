@@ -29,6 +29,6 @@ To remove the meta extensions for the title and description from the example JSO
 5. Commit to GitHub and send a PR to the upstream branch
 
 
-Note: I updated the .github/workflows to run a Github action to build and deploy the ig on GitHub pages. It requires Lloyd's scripts and the `fsh-generated` folder in the repository. How I remove the submodule is unclear.
+Note: I updated the .github/workflows to run a Github action to build and deploy the ig on GitHub pages. It requires Lloyd's `scripts` submodule and the `fsh-generated` folder in the repository. How I remove the submodule is unclear.
 
 
