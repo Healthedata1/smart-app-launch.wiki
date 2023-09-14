@@ -1,8 +1,8 @@
-background:  I hand edit FHIR conformance artifacts and examples in YAML and create separate the resources-yaml and examples-yaml folder for them in the input directory.  the repository can be run as is using the ig-script provided with the publisher and running sushi together with publisher. However, I run sushi and the ig-publisher as two separate processes.  This allows me to convert the YAML to JSON and optionally update JSON files and Sushi generated artifacts before running the publisher, or just run either the publisher or sushi. For example I can remove the meta extensions for title and description from the example files. This is all done via a bash script that contains several inputs:
+background:  I hand edit FHIR conformance artifacts and examples in YAML and create separate resources-yaml and examples-yaml folders for them in the input directory.  The repository can be run as is using the ig-script provided by the publisher and running sushi together with the publisher. However, I run sushi and the ig-publisher as two separate processes.  This allows me to convert the YAML to JSON and optionally update JSON files and Sushi-generated artifacts before running the publisher or running either the publisher or sushi alone. For example, I can remove the meta extensions for title and description from the example files. This is all done via a bash script that contains several inputs:
 
 Bash script: https://github.com/Healthedata1/Healthedata1-Sandbox/blob/master/publish.sh
 
-grab bash documentation
+inline bash documentation
 ~~~bash
 echo "================================================================="
 echo === Publish $SOURCE IG!!! $(date -u) ===
